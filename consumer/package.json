@@ -1,0 +1,13 @@
+{
+  "name": "nobuild-consumer",
+  "version": "1.0.0",
+  "description": "Consumer playground for testing no-build TypeScript DX",
+  "type": "module",
+  "scripts": {
+    "check": "tsc --noEmit",
+    "link:all": "npm link @nobuild-exp/pure-jsdoc @nobuild-exp/jsdoc-emit-dts @nobuild-exp/handwritten-dts @nobuild-exp/hybrid-import-type @nobuild-exp/exports-types-condition @nobuild-exp/type-inherit"
+  },
+  "devDependencies": {
+    "typescript": "^5.7.0"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "name": "@nobuild-exp/type-inherit",
+  "version": "0.0.1",
+  "type": "module",
+  "exports": {
+    ".": {
+      "types": "./src/index.d.ts",
+      "import": "./src/index.js"
+    }
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "name": "@nobuild-exp/exports-types-condition",
+  "version": "1.0.0",
+  "description": "No-build TypeScript experiment: Modern exports with types condition first",
+  "type": "module",
+  "exports": {
+    ".": {
+      "types": "./src/index.d.ts",
+      "import": "./src/index.js",
+      "default": "./src/index.js"
+    }
+  },
+  "files": [
+    "src"
+  ],
+  "keywords": [
+    "typescript",
+    "no-build",
+    "exports-types"
+  ],
+  "license": "MIT"
+}

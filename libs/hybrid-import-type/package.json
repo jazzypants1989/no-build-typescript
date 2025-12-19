@@ -1,0 +1,24 @@
+{
+  "name": "@nobuild-exp/hybrid-import-type",
+  "version": "1.0.0",
+  "description": "No-build TypeScript experiment: Complex types in .d.ts, @import in JSDoc",
+  "type": "module",
+  "main": "./src/index.js",
+  "types": "./src/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./src/index.d.ts",
+      "import": "./src/index.js"
+    }
+  },
+  "files": [
+    "src"
+  ],
+  "keywords": [
+    "typescript",
+    "no-build",
+    "hybrid",
+    "jsdoc-import"
+  ],
+  "license": "MIT"
+}

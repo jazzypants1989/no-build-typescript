@@ -1,0 +1,35 @@
+{
+  "name": "@nobuild-exp/jsdoc-emit-dts",
+  "version": "1.0.0",
+  "description": "No-build TypeScript experiment: JSDoc + tsc --emitDeclarationOnly",
+  "type": "module",
+  "main": "./src/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./src/index.js"
+    },
+    "./example-source-test.js": {
+      "types": "./dist/example-source-test.d.ts",
+      "import": "./src/example-source-test.js"
+    }
+  },
+  "files": [
+    "src",
+    "dist"
+  ],
+  "scripts": {
+    "build:types": "tsc"
+  },
+  "devDependencies": {
+    "typescript": "^5.7.0"
+  },
+  "keywords": [
+    "jsdoc",
+    "typescript",
+    "no-build",
+    "emit-dts"
+  ],
+  "license": "MIT"
+}

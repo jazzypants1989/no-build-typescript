@@ -1,0 +1,26 @@
+{
+  "name": "@nobuild-exp/handwritten-dts",
+  "version": "1.0.0",
+  "description": "No-build TypeScript experiment: Minimal .js + hand-crafted .d.ts",
+  "type": "module",
+  "main": "./src/index.js",
+  "types": "./src/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./src/index.d.ts",
+      "import": "./src/index.js"
+    }
+  },
+  "files": [
+    "src"
+  ],
+  "keywords": [
+    "typescript",
+    "no-build",
+    "hand-written-dts"
+  ],
+  "license": "MIT",
+  "devDependencies": {
+    "typescript": "^5.9.3"
+  }
+}
